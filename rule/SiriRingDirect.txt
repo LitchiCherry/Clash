@@ -1,0 +1,3 @@
+payload:
+- DOMAIN-SUFFIX,guzzoni.apple.com
+- DOMAIN-SUFFIX,siri.apple.com
